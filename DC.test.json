@@ -92,8 +92,8 @@
               "resource": {
                 "@type": "dctypes:Image",
                 "@id": "https://iiif.uits.iu.edu/iiif/2/s3:%2F%2Fdcs%2Fdc-prod%2Fx0%2F59%2Ff0%2F48%2Fx059f0483-original_file.ptif/full/600,/0/default.jpg",
-                "height": 10445,
-                "width": 7849,
+                "height": 9184,
+                "width": 6164,
                 "format": null,
                 "service": {
                   "@context": "http://iiif.io/api/image/2/context.json",
