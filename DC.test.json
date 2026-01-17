@@ -1,0 +1,121 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@type": "sc:Manifest",
+  "@id": "https://digitalcollections.iu.edu/concern/paged_resources/b8517f38c/manifest",
+  "label": "1974-07-03, Indiana Daily Student",
+  "metadata": [
+    {
+      "label": "Title",
+      "value": [
+        "1974-07-03, Indiana Daily Student"
+      ]
+    },
+    {
+      "label": "Contributors",
+      "value": [
+        "Editor: Vic Bracht"
+      ]
+    },
+    {
+      "label": "Rights statement",
+      "value": [
+        "<a href='http://rightsstatements.org/vocab/InC-EDU/1.0/'>In Copyright - Educational Use Permitted</a>"
+      ]
+    },
+    {
+      "label": "Publication Year",
+      "value": [
+        "1974"
+      ]
+    },
+    {
+      "label": "Holding Location",
+      "value": [
+        "<a href='https://digitalcollections.iu.edu/catalog?f%5Bholding_location_sim%5D%5B%5D=B-ARCHIVES&locale=en'>B-ARCHIVES</a>"
+      ]
+    },
+    {
+      "label": "Printed Date",
+      "value": [
+        "July 3, 1974, Indiana Daily Student"
+      ]
+    },
+    {
+      "label": "Source Identifier",
+      "value": [
+        "iub_IDS_1974_07_03_106_198"
+      ]
+    },
+    {
+      "label": "Dimensions (h x w, inches)",
+      "value": [
+        "22.5 x 15"
+      ]
+    },
+    {
+      "label": "Source Metadata Identifier",
+      "value": [
+        "iub_IDS_1974_07_03_106_198"
+      ]
+    },
+    {
+      "label": "Publisher",
+      "value": [
+        "<a href='https://digitalcollections.iu.edu/catalog?f%5Bcampus_sim%5D%5B%5D=IUB&locale=en'>IU Bloomington</a>"
+      ]
+    }
+  ],
+  "service": [
+    {
+      "@context": "http://iiif.io/api/search/0/context.json",
+      "profile": "http://iiif.io/api/search/0/search",
+      "label": "Search within this manifest",
+      "@id": "https://digitalcollections.iu.edu/catalog/b8517f38c/iiif_search"
+    }
+  ],
+  "sequences": [
+    {
+      "@type": "sc:Sequence",
+      "@id": "https://digitalcollections.iu.edu/concern/paged_resources/b8517f38c/manifest/sequence/normal",
+      "rendering": [],
+      "canvases": [
+        {
+          "@type": "sc:Canvas",
+          "@id": "https://digitalcollections.iu.edu/concern/paged_resources/b8517f38c/manifest/canvas/x059f0483",
+          "label": "iub_IDS_1974_07_03_106_198_01_001.ptif",
+          "width": 6164,
+          "height": 9184,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@type": "dctypes:Image",
+                "@id": "https://iiif.uits.iu.edu/iiif/2/s3:%2F%2Fdcs%2Fdc-prod%2Fx0%2F59%2Ff0%2F48%2Fx059f0483-original_file.ptif/full/600,/0/default.jpg",
+                "height": 9184,
+                "width": 6164,
+                "format": null,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.uits.iu.edu/iiif/2/s3:%2F%2Fdcs%2Fdc-prod%2Fx0%2F59%2Ff0%2F48%2Fx059f0483-original_file.ptif",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://digitalcollections.iu.edu/concern/paged_resources/b8517f38c/manifest/canvas/x059f0483"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "structures": [
+    {
+      "@type": "sc:Range",
+      "@id": "https://digitalcollections.iu.edu/concern/paged_resources/b8517f38c/manifest/range/rdfedf5fd-915a-4042-8ed0-7cb8464e2c1e",
+      "label": "",
+      "viewingHint": "top",
+      "ranges": [],
+      "canvases": []
+    }
+  ]
+}
